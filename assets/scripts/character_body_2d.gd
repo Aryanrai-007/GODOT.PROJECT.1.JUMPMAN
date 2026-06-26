@@ -4,7 +4,7 @@ extends CharacterBody2D
 #const SPEED = 300.0
 #const JUMP_VELOCITY = -400.0
 @export var speed = 10
-@export var jump_vel = 10
+@export var jump_vel = 15
 var speed_mult = 30
 var jump_mult = -20
 var direction = 0
