@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://qcjcvfmv0xl3"]
+
+[ext_resource type="Texture2D" uid="uid://cwyd0ahd8qiu5" path="res://assets/sprites/1_Mine_Tileset_1_16.png" id="1_o23ij"]
+[ext_resource type="PackedScene" uid="uid://cc6gtwxghk07" path="res://assets/scenes/character_body_2d.tscn" id="2_sr7qv"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ifg76"]
+texture = ExtResource("1_o23ij")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:0/0 = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:0/0 = 0
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:0/0 = 0
+4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:0/0 = 0
+5:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:1/0 = 0
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:1/0 = 0
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:1/0 = 0
+4:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:1/0 = 0
+5:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:2/0 = 0
+0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:2/0 = 0
+1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:2/0 = 0
+2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:2/0 = 0
+3:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:2/0 = 0
+4:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:2/0 = 0
+5:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:3/0 = 0
+0:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:3/0 = 0
+1:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:3/0 = 0
+2:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:3/0 = 0
+3:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:3/0 = 0
+4:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:3/0 = 0
+5:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSet" id="TileSet_mq8aq"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_ifg76")
+
+[node name="area1" type="Node2D" unique_id=169353495]
+
+[node name="TileMap" type="TileMap" parent="." unique_id=1269380166]
+tile_set = SubResource("TileSet_mq8aq")
+format = 2
+layer_0/tile_data = PackedInt32Array(0, 0, 3, 1, 65536, 3, 2, 262144, 3, 3, 262144, 3, 4, 65536, 3, 6, 262144, 3, 8, 0, 3, 9, 262144, 3, 10, 131072, 3, 11, 0, 3, 12, 0, 3, 13, 65536, 3, 65535, 131072, 3, 5, 131072, 3, 7, 262144, 3, -131065, 262144, 1, -65529, 262144, 2, -196600, 262144, 1, -131064, 262144, 2, -65528, 262144, 3, -131069, 262144, 1, -65533, 262144, 2, -65534, 262144, 2, -65530, 262144, 2, -65527, 262144, 3, -131063, 262144, 3, -131062, 262144, 2, -65526, 262144, 3, -131061, 262144, 2, -65525, 262144, 3, -65524, 262144, 2, -262134, 262144, 2, -196598, 262144, 3, -196599, 262144, 2, 131071, 262144, 3, 65536, 327680, 3, 65537, 262144, 3, 65538, 327680, 3, 65539, 262144, 3, 65540, 327680, 3, 65541, 262144, 3, 65542, 327680, 3, 65543, 262144, 3, 65544, 327680, 3, 65545, 262144, 3, 65546, 327680, 3, 65547, 262144, 3, 65548, 0, 3, 65549, 65536, 3, 65550, 131072, 3, 14, 131072, 3, 65531, 0, 3, 65532, 65536, 3, 65533, 131072, 3, 65534, 196608, 3, 131067, 0, 3, 131068, 65536, 3, 131069, 131072, 3, 131070, 196608, 3)
+
+[node name="player" parent="TileMap" unique_id=829939877 instance=ExtResource("2_sr7qv")]
