@@ -3,6 +3,15 @@
 [ext_resource type="Texture2D" uid="uid://vqclmfojeavm" path="res://assets/sprites/Char_001.png" id="1_64yqu"]
 [ext_resource type="Script" uid="uid://bt4augd33bgp0" path="res://assets/scripts/character_body_2d.gd" id="1_c75ah"]
 
+[sub_resource type="Animation" id="Animation_c75ah"]
+resource_name = "idle"
+length = 2.0
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_u3yq6"]
+_data = {
+&"idle": SubResource("Animation_c75ah")
+}
+
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_kfvix"]
 radius = 8.0
 height = 16.0
@@ -18,6 +27,7 @@ zoom = Vector2(5, 5)
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="agent controller" unique_id=1255089190]
 root_node = NodePath("../..")
+libraries/ = SubResource("AnimationLibrary_u3yq6")
 
 [node name="Sprite2D" type="Sprite2D" parent="agent controller" unique_id=1478420341]
 position = Vector2(0, -8)
